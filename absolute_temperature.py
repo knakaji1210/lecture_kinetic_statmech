@@ -75,6 +75,7 @@ ani = FuncAnimation(
     blit=False
 )
 
-ani.save('./gif/absotute_temperature.gif', dpi=300)
+savefile = './mp4/absotute_temperature.mp4'
+ani.save(savefile, writer='ffmpeg', fps=30, extra_args=['-r', '30'])
 
 plt.show()
